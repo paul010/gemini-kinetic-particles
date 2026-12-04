@@ -114,6 +114,76 @@ const REF_BUTTERFLY = `<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/
 
 export const TESTS: BenchTest[] = [
   {
+    "id": "m4-video-pelican-svg",
+    "title": {
+      "en": "Pelican cycling · on-screen prompt",
+      "zh": "鹈鹕骑自行车 · 视频原题"
+    },
+    "category": "svg",
+    "prompt": "在html中制作一个鹈鹕骑自行车的SVG动画",
+    "whatItTests": {
+      "en": "On-screen wording (01:25). At 01:51, check pelican recognizability, pedal contact and looping motion. Separate from the existing long SVG prompt. Source: Shenfan Laogou, 2026-12-04 (YouTube: IEIqs4-DPxo). Not run on DailyCosmos.",
+      "zh": "画面短句（01:25）。对照 01:51：鹈鹕是否可辨、脚踩踏板、车轮和踩踏是否自然循环。与站内原有的长版 SVG 题分开。 来源：神烦老狗，2026-12-04（YouTube: IEIqs4-DPxo）。本站待实测。"
+    },
+    "results": []
+  },
+  {
+    "id": "m4-video-four-websites",
+    "title": {
+      "en": "Four distinct websites · reconstructed",
+      "zh": "四个不同风格的网站 · 复测版"
+    },
+    "category": "webpage",
+    "prompt": "做一个名为「四个网站」的网页合集。交付可从本地打开的 index.html 和四个独立页面，每页能回到入口。四站分别是：① 潮汐观测站，深蓝仪表风，用示例潮位曲线与可展开的潮间带生物卡片；② 栖居，暖白留白和建筑线稿，做住宅案例集与案例详情；③ 噪音花园，黑底荧光色的音乐节官网，阵容按日期和舞台筛选，票种按钮打开模拟购票，FAQ 能展开；④ 山雾茶事，深绿、自然留白的茶品牌小站，展示茶品、冲泡步骤和模拟预约。全部使用虚构数据；不要接真实付款或服务。用原生 HTML、CSS、JS 和自绘 SVG，适配手机；所有按钮应有真实可见反馈。交付后逐一检查四站入口、返回、筛选与弹窗。",
+    "whatItTests": {
+      "en": "Reconstructed from the four-site overview (02:04). Judge visual differentiation, navigation and real interaction. Source: Shenfan Laogou, 2026-12-04 (YouTube: IEIqs4-DPxo). Not run on DailyCosmos.",
+      "zh": "按 02:04 展示重写，不是原词。看四套视觉是否真的不同，入口与交互是否可用。 来源：神烦老狗，2026-12-04（YouTube: IEIqs4-DPxo）。本站待实测。"
+    },
+    "results": []
+  },
+  {
+    "id": "m4-video-3d-valley",
+    "title": {
+      "en": "Explorable 3D valley · reconstructed",
+      "zh": "可探索的 3D 山谷 · 复测版"
+    },
+    "category": "3d",
+    "prompt": "做一个浏览器里可实时探索的 3D 山谷。起点在有风吹草和花的小路，湖对岸有树林、雪山和汇入湖中的瀑布。用简化几何或程序纹理生成地形、树、草、水面与瀑布，不用外部模型。支持 WASD 移动和鼠标环视，不能穿过地面；湖面要有动态水纹，瀑布可辨且能走近观察。给出开始、操作提示和回到起点按钮。提交一个可运行的网页，说明如何启动。用同一台机器从起点走到湖边、再到瀑布旁，观察是否掉帧、闪烁或穿模。",
+    "whatItTests": {
+      "en": "Reconstructed from 08:28, 08:48 and 09:33. Check depth, moving water and navigability. Source: Shenfan Laogou, 2026-12-04 (YouTube: IEIqs4-DPxo). Not run on DailyCosmos.",
+      "zh": "按 08:28、08:48 和 09:33 的画面重写，不是原词。测空间感、水体表现和探索手感。 来源：神烦老狗，2026-12-04（YouTube: IEIqs4-DPxo）。本站待实测。"
+    },
+    "results": []
+  },
+  {
+    "id": "m4-video-pixel-boss",
+    "title": {
+      "en": "Pixel platformer: Brick Colossus · reconstructed",
+      "zh": "像素平台游戏：砖垒巨像 · 复测版"
+    },
+    "category": "webpage",
+    "prompt": "用一个独立 HTML 文件做一关原创 2D 像素平台游戏。玩家可以左右移动、跳跃、攻击，关卡中有不同高度的平台、能拾取的补给和一个名为「砖垒巨像」的两阶段 Boss。第二阶段至少改变一种攻击方式，并有清楚的切换提示。实现平台碰撞、伤害和短暂无敌、玩家与 Boss 血量、失败重来、击败后通关提示。素材用 Canvas 或代码绘制，不使用原作角色或下载资源。打开就能玩；请亲自完成一次「进入第二阶段→打赢→重来」的验证，并区分已验证与未验证。",
+    "whatItTests": {
+      "en": "Reconstructed from the 09:02 demo. Check collisions, combat feedback, boss phases and the win/restart loop. Source: Shenfan Laogou, 2026-12-04 (YouTube: IEIqs4-DPxo). Not run on DailyCosmos.",
+      "zh": "按 09:02 演示重写，不是原词。测碰撞、攻击反馈、阶段切换和完整通关。 来源：神烦老狗，2026-12-04（YouTube: IEIqs4-DPxo）。本站待实测。"
+    },
+    "results": []
+  },
+  {
+    "id": "m4-video-side-view-racer",
+    "title": {
+      "en": "Low-poly side-view racer · reconstructed",
+      "zh": "低多边形横向赛车 · 复测版"
+    },
+    "category": "webpage",
+    "prompt": "制作一个可玩的横向 2D 赛车网页。车从左到右行驶，镜头跟随；用几何图形画车、树、坡道与一个醒目的环形路段。支持加速、刹车与空中调整姿态，显示速度与收集物数量；路面应有实际碰撞，收集物只记一次，翻车后可重新开始。用纯 HTML、CSS 和 JavaScript 自绘全部素材，附操作说明，不依赖后端。验收：赛车能加速、跨过坡道、拾取道具、重开后速度和收集数回到初始值。",
+    "whatItTests": {
+      "en": "Reconstructed from the race display at 10:07. Controls and acceptance checks were added for retesting. Source: Shenfan Laogou, 2026-12-04 (YouTube: IEIqs4-DPxo). Not run on DailyCosmos.",
+      "zh": "按 10:07 的赛车画面重写，车辆控制和验收是复测时补的，不是原词。 来源：神烦老狗，2026-12-04（YouTube: IEIqs4-DPxo）。本站待实测。"
+    },
+    "results": []
+  },
+  {
     id: 'macos-dayline-image',
     title: { en: 'macOS native task app image', zh: 'macOS 原生任务应用图片' },
     category: 'image',
