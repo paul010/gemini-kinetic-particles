@@ -128,6 +128,20 @@ export const TESTS: BenchTest[] = [
     "results": []
   },
   {
+    "id": "m4-video-pelican-feedback-ab",
+    "title": {
+      "en": "Pelican cycling · Cowork feedback A/B",
+      "zh": "鹈鹕骑自行车 · Cowork 反馈 A/B 复测"
+    },
+    "category": "svg",
+    "prompt": "这是复测操作单，不要整段贴给 Cowork。先用上方「视频原题」生成并保存 V0，或复用已有的同一份 V0。保留 V0，不覆盖。用同一个 Cowork 模型、同一个浏览器，把 V0 的同一份 HTML 分别交给两个独立的新会话；每组只改一轮，时间上限相同（例如各 5 分钟），B 不得继承 A 的结果。分别复制下面对应的一段。\n\nA｜只让它自查\n请检查附件中的第一版鹈鹕骑车 HTML，并自行修订一次。保留原题要求，输出一份独立、可在浏览器打开的 HTML，不覆盖输入文件。交付后停止，不要开启第二轮。请区分实际验证与未验证的项目。\n\nB｜给一条真实反馈\n请修订附件中的同一份第一版鹈鹕骑车 HTML，只改一次。浏览器里实际看到的问题是：【填写 V0 录屏中观察到的一条具体偏差】。优先修正这条，保留原题要求，输出一份独立、可在浏览器打开的 HTML，不覆盖输入文件。交付后停止，不要开启第二轮。请区分实际验证与未验证的项目。\n\n人工验收｜先在 V0 上观察一整圈，没看到真实偏差就先不跑 B。分别打开 V0、A 和 B，用相同浏览器逐项观察：脚是否连续跟着踏板、轮辐是否相对车架转动、刷新后效果是否仍可复现。不要用模型的自评代替录屏。\n记录｜版本｜脚跟踏板｜轮辐转动｜刷新复现｜总用时｜人工用时｜录屏时间码。只报告这一次实际看到的结果。",
+    "whatItTests": {
+      "en": "Same baseline, same time cap, one edit per arm: generic self-review vs. one concrete observation from the recording. Verify motion in the browser. Inspired by Karpathy’s autoresearch experiment loop; not an official prompt or a reported result. Not run on DailyCosmos.",
+      "zh": "同一起点、同样限时、各改一轮。对比「让 AI 自查」和「给一条录屏里看到的具体反馈」，结果由人打开浏览器验收。借鉴 Karpathy 的 autoresearch 实验思路，不是官方提示词。本站待实测。"
+    },
+    "results": []
+  },
+  {
     "id": "m4-video-four-websites",
     "title": {
       "en": "Four distinct websites · reconstructed",
