@@ -898,6 +898,10 @@ const Home: React.FC<HomeProps> = ({ onNavigate }) => {
               <p className="font-mono text-xs uppercase tracking-[0.2em] text-gold">{t(COPY.work.label)}</p>
               <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-4xl">{t(COPY.work.heading)}</h2>
               <p className="mt-3 max-w-md text-sm leading-relaxed text-ink/55">{t(COPY.work.sub)}</p>
+              <a href="https://heydalei.com/?utm_source=dailycosmos.net&amp;utm_medium=referral&amp;utm_campaign=practice#practice" rel="nofollow" className="mt-2 inline-flex min-h-11 items-center gap-2 rounded text-sm font-semibold text-accent hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
+                {t({ zh: '去 HeyDalei 试一张实战卡，分清事实和猜测（试用版）', en: 'Try a HeyDalei exercise on facts and assumptions (beta)' })}
+                <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+              </a>
             </div>
           </div>
 
