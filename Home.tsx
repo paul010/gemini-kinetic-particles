@@ -752,7 +752,7 @@ const Home: React.FC<HomeProps> = ({ onNavigate }) => {
                   key={code}
                   onClick={() => setLang(code)}
                   aria-pressed={lang === code}
-                  className={`rounded-full px-2.5 py-1 transition-colors ${
+                  className={`min-h-10 min-w-11 rounded-full px-2.5 py-1 transition-colors md:min-h-0 md:min-w-0 ${
                     lang === code ? 'bg-accent text-paper' : 'text-ink/60 hover:text-ink'
                   }`}
                 >
@@ -771,8 +771,8 @@ const Home: React.FC<HomeProps> = ({ onNavigate }) => {
             </a>
             <button
               onClick={() => setMenuOpen((v) => !v)}
-              className="grid h-9 w-9 place-items-center rounded-full border border-ink/15 bg-ink/5 text-ink/80 md:hidden"
-              aria-label="Menu"
+              className="grid h-11 w-11 place-items-center rounded-full border border-ink/15 bg-ink/5 text-ink/80 md:hidden"
+              aria-label={t({ en: 'Menu', zh: '菜单' })}
               aria-expanded={menuOpen}
               aria-controls="mobile-nav"
             >
@@ -862,11 +862,11 @@ const Home: React.FC<HomeProps> = ({ onNavigate }) => {
               <ArrowUpRight className="h-4 w-4 shrink-0 text-accent/60 transition-colors group-hover:text-accent" aria-hidden="true" />
             </a>
 
-            <div className="hero-in mt-5 flex flex-wrap items-center gap-x-6 gap-y-3" style={{ animationDelay: '0.46s' }}>
+            <div className="hero-in mt-4 grid max-w-[440px] grid-cols-2 items-center gap-2 sm:mt-5 sm:flex sm:flex-wrap sm:gap-x-6 sm:gap-y-3" style={{ animationDelay: '0.46s' }}>
               <Magnetic strength={0.4}>
                 <button
                   onClick={() => goTo('work')}
-                  className="link-underline group inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-ink/85 transition-colors hover:text-ink"
+                  className="link-underline group inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-ink/85 transition-colors hover:text-ink max-sm:w-full max-sm:justify-center max-sm:rounded-xl max-sm:border max-sm:border-gold/30 max-sm:bg-gold/5 max-sm:text-gold"
                 >
                   {t(COPY.hero.ctaWork)}
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -875,7 +875,7 @@ const Home: React.FC<HomeProps> = ({ onNavigate }) => {
               <Magnetic strength={0.4}>
                 <button
                   onClick={() => goTo('videos')}
-                  className="link-underline inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-ink/85 transition-colors hover:text-ink"
+                  className="link-underline inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-ink/85 transition-colors hover:text-ink max-sm:w-full max-sm:justify-center max-sm:rounded-xl max-sm:border max-sm:border-gold/30 max-sm:bg-gold/5 max-sm:text-gold"
                 >
                   <YoutubeLogo className="h-4 w-4" weight="fill" />
                   {t(COPY.hero.ctaVideo)}

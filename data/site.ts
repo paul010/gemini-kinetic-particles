@@ -1143,7 +1143,7 @@ export const COPY = {
       zh: 'AI 又变了，和你有什么关系？一起看清变化、动手做出小成果，判断哪些值得花时间。作品能直接试，视频讲具体做法。',
     },
     ctaWork: { en: 'Try a project', zh: '找个作品试试' },
-    ctaVideo: { en: 'Watch a walkthrough', zh: '看实战视频' },
+    ctaVideo: { en: 'Watch videos', zh: '看实战视频' },
   },
   work: {
     label: { en: 'Start here', zh: '从这里开始' },

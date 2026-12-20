@@ -2,56 +2,128 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-11-03T13:00:10+00:00",
+  "updatedAt": "2026-12-20T00:56:31+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
     {
-      "id": "LLAPQS-xsWU",
-      "title": "Gartner 2027｜第1期：AI會寫程式，為什麼企業還不敢上線？",
-      "publishedAt": "2026-11-03T02:15:44+00:00",
-      "date": "2026-11-03",
-      "duration": "13:54",
-      "url": "https://www.youtube.com/watch?v=LLAPQS-xsWU"
+      "id": "Amxgl35_IBg",
+      "title": "GPT-Live-1.2 能看懂倒计时，剪刘海敢听它的吗？｜Would You Let AI Guide Your Haircut?",
+      "publishedAt": "2026-12-19T04:25:33+00:00",
+      "date": "2026-12-19",
+      "duration": "4:50",
+      "url": "https://www.youtube.com/watch?v=Amxgl35_IBg"
     },
     {
-      "id": "_teASemp6kQ",
-      "title": "AI 初稿很快，返工誰來？把驗收、交接與人的時間算清楚",
-      "publishedAt": "2026-11-02T23:14:21+00:00",
-      "date": "2026-11-03",
-      "duration": "7:42",
-      "url": "https://www.youtube.com/watch?v=_teASemp6kQ"
+      "id": "a4oh20_oSgE",
+      "title": "Gemini Helium 单价便宜一半，算上返工还省吗？｜Helium vs Neon: Does Rework Eat the Savings?",
+      "publishedAt": "2026-12-19T03:19:06+00:00",
+      "date": "2026-12-19",
+      "duration": "8:36",
+      "url": "https://www.youtube.com/watch?v=a4oh20_oSgE"
     },
     {
-      "id": "gBhIx2SUXaA",
-      "title": "做出來了，還能改嗎？AI 遊戲與 Android 開發的下一步 | Built, Now What?",
-      "publishedAt": "2026-11-02T23:13:57+00:00",
-      "date": "2026-11-03",
-      "duration": "10:09",
-      "url": "https://www.youtube.com/watch?v=gBhIx2SUXaA"
+      "id": "pd1VCbHNKHo",
+      "title": "四个 AI 查一张表，怎么比一个还慢？｜How Hydra and GLM Split the Work",
+      "publishedAt": "2026-12-18T05:13:35+00:00",
+      "date": "2026-12-18",
+      "duration": "8:25",
+      "url": "https://www.youtube.com/watch?v=pd1VCbHNKHo"
     },
     {
-      "id": "SN0XcteDG3I",
-      "title": "AI 做出來了，真的能用嗎？從真機到 Agent 的實作筆記",
-      "publishedAt": "2026-11-01T23:07:53+00:00",
-      "date": "2026-11-02",
-      "duration": "15:22",
-      "url": "https://www.youtube.com/watch?v=SN0XcteDG3I"
+      "id": "S4I00wC8ifo",
+      "title": "AI 说做好了，我再看五秒｜Why I Watch 5 More Seconds of an AI Demo",
+      "publishedAt": "2026-12-17T22:44:46+00:00",
+      "date": "2026-12-18",
+      "duration": "9:12",
+      "url": "https://www.youtube.com/watch?v=S4I00wC8ifo"
     },
     {
-      "id": "T3w_UC3gnXI",
-      "title": "Grok Bot 接手工作，最後誰驗收？｜AI Teammates: Who Checks the Work?",
-      "publishedAt": "2026-11-01T13:37:35+00:00",
-      "date": "2026-11-01",
-      "duration": "9:36",
-      "url": "https://www.youtube.com/watch?v=T3w_UC3gnXI"
+      "id": "MATAci_3vKA",
+      "title": "Claude × Render 做投票网站，一个人能投两票吗？｜Can One User Vote Twice?",
+      "publishedAt": "2026-12-17T22:36:36+00:00",
+      "date": "2026-12-18",
+      "duration": "8:53",
+      "url": "https://www.youtube.com/watch?v=MATAci_3vKA"
     },
     {
-      "id": "Wz5_DeM1Tbg",
-      "title": "AI作品很惊艳，然后呢？｜Carbon & Fable: What Comes Next?",
-      "publishedAt": "2026-11-01T08:45:01+00:00",
-      "date": "2026-11-01",
-      "duration": "9:20",
-      "url": "https://www.youtube.com/watch?v=Wz5_DeM1Tbg"
+      "id": "fpr3p6wHsmk",
+      "title": "剪 AI 动画，该切还是再等等？同样 6 秒，我剪了两版｜When to Cut and When to Hold a Shot",
+      "publishedAt": "2026-12-16T23:21:54+00:00",
+      "date": "2026-12-17",
+      "duration": "8:01",
+      "url": "https://www.youtube.com/watch?v=fpr3p6wHsmk"
+    },
+    {
+      "id": "zeSeneY6J0A",
+      "title": "AI 都会写代码了，为什么还要带新人？｜Why Mentor New Coders in the Age of AI?｜每日奇观 19",
+      "publishedAt": "2026-12-16T07:30:54+00:00",
+      "date": "2026-12-16",
+      "duration": "3:50",
+      "url": "https://www.youtube.com/watch?v=zeSeneY6J0A"
+    },
+    {
+      "id": "SH-Z2ju4t_8",
+      "title": "DeepSeek V4.1 真赢了 Opus 5.5？五项跑分与 PPT 演示｜Kling 4.5 & ChatGPT Skydive",
+      "publishedAt": "2026-12-16T02:36:14+00:00",
+      "date": "2026-12-16",
+      "duration": "8:55",
+      "url": "https://www.youtube.com/watch?v=SH-Z2ju4t_8"
+    },
+    {
+      "id": "7QeaHCgx8sw",
+      "title": "AI 写代码能快 10 倍？Linus 现场澄清｜Linus Torvalds on the 10x AI Coding Claim｜每日奇观 18",
+      "publishedAt": "2026-12-15T11:38:17+00:00",
+      "date": "2026-12-15",
+      "duration": "4:43",
+      "url": "https://www.youtube.com/watch?v=7QeaHCgx8sw"
+    },
+    {
+      "id": "6iDrOvmxeaI",
+      "title": "ChatGPT Skydive 能替你剪片、发邮件，哪一下得自己来？｜Would You Let ChatGPT Hit Send?",
+      "publishedAt": "2026-12-15T04:36:18+00:00",
+      "date": "2026-12-15",
+      "duration": "8:37",
+      "url": "https://www.youtube.com/watch?v=6iDrOvmxeaI"
+    },
+    {
+      "id": "DCYmbwSzAd8",
+      "title": "Haru 122B 聊火锅像真人，一句“先别订”，AI 能听懂吗？｜Can You Interrupt Haru Voice AI?",
+      "publishedAt": "2026-12-14T22:19:31+00:00",
+      "date": "2026-12-15",
+      "duration": "8:28",
+      "url": "https://www.youtube.com/watch?v=DCYmbwSzAd8"
+    },
+    {
+      "id": "0Wf0W57l9g0",
+      "title": "GPT-6.3 和 Codex 做游戏，玩完还想再来一局吗？｜Would You Play an AI Game Twice?",
+      "publishedAt": "2026-12-14T22:18:50+00:00",
+      "date": "2026-12-15",
+      "duration": "8:21",
+      "url": "https://www.youtube.com/watch?v=0Wf0W57l9g0"
+    },
+    {
+      "id": "jXErQcPeciY",
+      "title": "GPT-6.3 Astra 做一条船等了 40 分钟，值吗？｜Is AI Worth the Wait?",
+      "publishedAt": "2026-12-13T23:53:09+00:00",
+      "date": "2026-12-14",
+      "duration": "8:45",
+      "url": "https://www.youtube.com/watch?v=jXErQcPeciY"
+    },
+    {
+      "id": "i8bKpmkoeSA",
+      "title": "GPT-6.3 Astra × Claude Fable 5.2｜AI 做完了，你怎么验？How to Check AI’s Work",
+      "publishedAt": "2026-12-13T12:13:57+00:00",
+      "date": "2026-12-13",
+      "duration": "8:36",
+      "url": "https://www.youtube.com/watch?v=i8bKpmkoeSA"
+    },
+    {
+      "id": "GbRArOv8RNE",
+      "title": "GPT-6.3 Astra 值得换吗？一个名额，两人都报名成功｜GPT-6.3 vs Claude Fable 5.2",
+      "publishedAt": "2026-12-13T09:58:19+00:00",
+      "date": "2026-12-13",
+      "duration": "8:33",
+      "url": "https://www.youtube.com/watch?v=GbRArOv8RNE"
     }
   ]
 }
