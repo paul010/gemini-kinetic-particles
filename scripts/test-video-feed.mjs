@@ -34,6 +34,21 @@ for (const title of ['用AI整理知识：从资料堆到能复用的笔记', '�
   assert.deepEqual(videoTitle(title), { zh: title, en: title });
 }
 assert.deepEqual(videoTitle('基准表现如何？Gemini Flash: Testing the Results'), { zh: '基准表现如何？', en: 'Gemini Flash: Testing the Results' });
+assert.deepEqual(videoTitle('一击，世界变色！Kling 4.5 动作短片｜One Hit Changes Everything｜每日奇观 24'), {
+  zh: '一击，世界变色！Kling 4.5 动作短片｜每日奇观 24',
+  en: 'One Hit Changes Everything · Daily Wonders 24',
+});
+assert.deepEqual(videoTitle('两个包子挤地铁，谁先被挤扁？｜AI Rush Hour & Three More Shorts · 每日奇观 23'), {
+  zh: '两个包子挤地铁，谁先被挤扁？｜每日奇观 23',
+  en: 'AI Rush Hour & Three More Shorts · Daily Wonders 23',
+});
+assert.deepEqual(videoTitle('选 GPT、Claude 还是本地 AI？先问这三句｜3 Questions Before You Pick an AI Tool'), {
+  zh: '选 GPT、Claude 还是本地 AI？先问这三句',
+  en: '3 Questions Before You Pick an AI Tool',
+});
+assert.deepEqual(videoTitle('中文节目｜每日奇观 24'), {
+  zh: '中文节目｜每日奇观 24', en: '中文节目｜每日奇观 24',
+});
 for (const bad of [null, {}, { ...snapshot, channelId: 'other' }, { ...snapshot, videos: [] },
   { ...snapshot, videos: [...snapshot.videos, snapshot.videos[0]] },
   ...['id', 'date', 'publishedAt', 'duration', 'title'].map(key => ({ ...snapshot, videos: [{ ...snapshot.videos[0], [key]: '' }, ...snapshot.videos.slice(1)] }))]) {
